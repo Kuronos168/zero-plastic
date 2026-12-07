@@ -43,8 +43,8 @@
   {
     "id": "pdu-jambangan",
     "nama": "Pusat Daur Ulang (PDU) Jambangan",
-    "lat": -7.3195,
-    "lng": 112.715,
+    "lat": -7.3175601,
+    "lng": 112.7165527,
     "alamat": "Jl. Jambangan Kebon Agung, Jambangan, Surabaya",
     "jenis": "pusat daur ulang",
     "plastik_diterima": [
@@ -53,10 +53,11 @@
       "kresek"
     ],
     "jam_buka": "Belum ada info",
-    "tujuan_gmaps": "PDU Jambangan, Surabaya",
+    "tujuan_gmaps": "TPS 3R Jambangan, Surabaya",
     "sumber": [
       "https://www.kemenlh.go.id/news/detail/dari-sampah-mereka-menjaga-napas-kota-kisah-para-pekerja-dan-warga-di-balik-pdu-jambangan-surabaya",
-      "https://www.suarasurabaya.net/senggang/2018/PDU-Jambangan-Sarana-Edukatif-Mengenal-Pengelolaan-Sampah/"
+      "https://www.suarasurabaya.net/senggang/2018/PDU-Jambangan-Sarana-Edukatif-Mengenal-Pengelolaan-Sampah/",
+      "https://www.google.com/maps/place/TPS+3R+JAMBANGAN/@-7.3175601,112.7165527,17z"
     ],
     "terverifikasi": true
   },
@@ -761,6 +762,550 @@
     "jam_buka": "Mengikuti jam buka taman",
     "sumber": [
       "https://headlinejatim.com/2025/10/21/pln-dorong-aksi-pelestarian-lingkungan-sambut-momen-hari-sumpah-pemuda/"
+    ],
+    "terverifikasi": true
+  },
+  {
+    "id": "ts-kertajaya-indah-timur-5",
+    "nama": "Tempat Sampah Kertajaya Indah Timur V",
+    "lat": -7.278495,
+    "lng": 112.781896,
+    "alamat": "Jl. Kertajaya Indah Timur V (dekat pos satpam), Manyar Sabrangan, Mulyorejo, Surabaya",
+    "jenis": "tempat sampah",
+    "plastik_diterima": [
+      "PET",
+      "HDPE",
+      "PP",
+      "kresek",
+      "sachet",
+      "styrofoam"
+    ],
+    "jam_buka": "Belum ada info",
+    "tujuan_gmaps": "Jalan Kertajaya Indah Timur V, Surabaya",
+    "sumber": [
+      "Pemetaan tim Unplastic the Plastic (Desember 2026)"
+    ],
+    "terverifikasi": true
+  },
+  {
+    "id": "ts-kertajaya-indah-timur-8",
+    "nama": "Tempat Sampah Kertajaya Indah Timur VIII",
+    "lat": -7.279185,
+    "lng": 112.784167,
+    "alamat": "Jl. Kertajaya Indah Timur VIII, Manyar Sabrangan, Mulyorejo, Surabaya",
+    "jenis": "tempat sampah",
+    "plastik_diterima": [
+      "PET",
+      "HDPE",
+      "PP",
+      "kresek",
+      "sachet",
+      "styrofoam"
+    ],
+    "jam_buka": "Belum ada info",
+    "tujuan_gmaps": "Jalan Kertajaya Indah Timur VIII, Surabaya",
+    "sumber": [
+      "Pemetaan tim Unplastic the Plastic (Desember 2026)"
+    ],
+    "terverifikasi": true
+  },
+  {
+    "id": "ts-ruko-sutorejo-prima",
+    "nama": "Tempat Sampah Ruko Sutorejo Prima",
+    "lat": -7.26062,
+    "lng": 112.794327,
+    "alamat": "Ruko Sutorejo Prima, dekat pintu masuk UWIKA, Dukuh Sutorejo, Mulyorejo, Surabaya",
+    "jenis": "tempat sampah",
+    "plastik_diterima": [
+      "PET",
+      "HDPE",
+      "PP",
+      "kresek",
+      "sachet",
+      "styrofoam"
+    ],
+    "jam_buka": "Belum ada info",
+    "tujuan_gmaps": "Universitas Widya Kartika, Surabaya",
+    "sumber": [
+      "Pemetaan tim Unplastic the Plastic (Desember 2026)"
+    ],
+    "terverifikasi": true
+  },
+  {
+    "id": "ts-depan-ruko-sutorejo",
+    "nama": "Tempat Sampah Depan Ruko Sutorejo",
+    "lat": -7.262634,
+    "lng": 112.792534,
+    "alamat": "Depan Ruko Sutorejo, Jl. Raya Sutorejo Prima, Mulyorejo, Surabaya",
+    "jenis": "tempat sampah",
+    "plastik_diterima": [
+      "PET",
+      "HDPE",
+      "PP",
+      "kresek",
+      "sachet",
+      "styrofoam"
+    ],
+    "jam_buka": "Belum ada info",
+    "tujuan_gmaps": "Ruko Sutorejo Prima, Surabaya",
+    "sumber": [
+      "Pemetaan tim Unplastic the Plastic (Desember 2026)"
+    ],
+    "terverifikasi": true
+  },
+  {
+    "id": "ts-manyar-tirtoasri",
+    "nama": "Tempat Sampah Manyar Tirtoasri",
+    "lat": -7.284827,
+    "lng": 112.768672,
+    "alamat": "Jl. Raya Manyar Tirtoasri No. 1-3 (depan Petra 2), Klampis Ngasem, Sukolilo, Surabaya",
+    "jenis": "tempat sampah",
+    "plastik_diterima": [
+      "PET",
+      "HDPE",
+      "PP",
+      "kresek",
+      "sachet",
+      "styrofoam"
+    ],
+    "jam_buka": "Belum ada info",
+    "tujuan_gmaps": "Jl. Raya Manyar Tirtoasri No. 1-3, Surabaya",
+    "sumber": [
+      "Pemetaan tim Unplastic the Plastic (Desember 2026)"
+    ],
+    "terverifikasi": true
+  },
+  {
+    "id": "ts-jemursari",
+    "nama": "Tempat Sampah Jl. Raya Jemursari",
+    "lat": -7.322532,
+    "lng": 112.742798,
+    "alamat": "Jl. Raya Jemursari (di pinggir jalan raya), Jemur Wonosari, Wonocolo, Surabaya",
+    "jenis": "tempat sampah",
+    "plastik_diterima": [
+      "PET",
+      "HDPE",
+      "PP",
+      "kresek",
+      "sachet",
+      "styrofoam"
+    ],
+    "jam_buka": "Belum ada info",
+    "tujuan_gmaps": "Jalan Raya Jemursari, Surabaya",
+    "sumber": [
+      "Pemetaan tim Unplastic the Plastic (Desember 2026)"
+    ],
+    "terverifikasi": true
+  },
+  {
+    "id": "tps-gebang-putih",
+    "nama": "TPS Gebang Putih",
+    "lat": -7.2843816,
+    "lng": 112.7853964,
+    "alamat": "Jalan Gebang Putih, Gebang Putih, Surabaya",
+    "jenis": "TPS",
+    "plastik_diterima": [
+      "PET",
+      "HDPE",
+      "PP",
+      "kresek",
+      "sachet",
+      "styrofoam"
+    ],
+    "jam_buka": "Belum ada info",
+    "sumber": [
+      "Pemetaan tim Unplastic the Plastic (Desember 2026)",
+      "https://www.google.com/maps/place/TPS+Gebang+Putih/@-7.2843816,112.7853964,17z"
+    ],
+    "terverifikasi": true
+  },
+  {
+    "id": "tps-klampis-ngasem",
+    "nama": "TPS Klampis Ngasem",
+    "lat": -7.288023,
+    "lng": 112.77763,
+    "alamat": "Klampis Ngasem, Sukolilo, Surabaya",
+    "jenis": "TPS",
+    "plastik_diterima": [
+      "PET",
+      "HDPE",
+      "PP",
+      "kresek",
+      "sachet",
+      "styrofoam"
+    ],
+    "jam_buka": "Belum ada info",
+    "tujuan_gmaps": "TPS Klampis Ngasem, Surabaya",
+    "sumber": [
+      "Pemetaan tim Unplastic the Plastic (Desember 2026)"
+    ],
+    "terverifikasi": true
+  },
+  {
+    "id": "tps-medokan-ayu",
+    "nama": "TPS Medokan Ayu",
+    "lat": -7.325691,
+    "lng": 112.800896,
+    "alamat": "Medokan Ayu, Rungkut, Surabaya",
+    "jenis": "TPS",
+    "plastik_diterima": [
+      "PET",
+      "HDPE",
+      "PP",
+      "kresek",
+      "sachet",
+      "styrofoam"
+    ],
+    "jam_buka": "Belum ada info",
+    "tujuan_gmaps": "TPS Medokan Ayu, Surabaya",
+    "sumber": [
+      "Pemetaan tim Unplastic the Plastic (Desember 2026)"
+    ],
+    "terverifikasi": true
+  },
+  {
+    "id": "bs-masidosi-6",
+    "nama": "Bank Sampah Masidosi 6",
+    "lat": -7.3058221,
+    "lng": 112.7942184,
+    "alamat": "Medokan Semampir, Surabaya",
+    "jenis": "bank sampah",
+    "plastik_diterima": [
+      "PET",
+      "HDPE",
+      "PP"
+    ],
+    "jam_buka": "Belum ada info",
+    "sumber": [
+      "Pemetaan tim Unplastic the Plastic (Desember 2026)",
+      "https://www.google.com/maps/place/Bank+Sampah+Masidosi+6/@-7.3058221,112.7942184,17z"
+    ],
+    "terverifikasi": true
+  },
+  {
+    "id": "bs-masidosi-2",
+    "nama": "Bank Sampah Masidosi 2",
+    "lat": -7.305445,
+    "lng": 112.7958002,
+    "alamat": "Medokan Semampir, Surabaya",
+    "jenis": "bank sampah",
+    "plastik_diterima": [
+      "PET",
+      "HDPE",
+      "PP"
+    ],
+    "jam_buka": "Belum ada info",
+    "sumber": [
+      "Pemetaan tim Unplastic the Plastic (Desember 2026)",
+      "https://www.google.com/maps/place/Bank+Sampah+Masidosi+2/@-7.305445,112.7958002,17z"
+    ],
+    "terverifikasi": true
+  },
+  {
+    "id": "tps-keputih",
+    "nama": "TPS Keputih",
+    "lat": -7.2947074,
+    "lng": 112.8071005,
+    "alamat": "Keputih, Surabaya",
+    "jenis": "TPS",
+    "plastik_diterima": [
+      "PET",
+      "HDPE",
+      "PP",
+      "kresek",
+      "sachet",
+      "styrofoam"
+    ],
+    "jam_buka": "Belum ada info",
+    "sumber": [
+      "Pemetaan tim Unplastic the Plastic (Desember 2026)",
+      "https://www.google.com/maps/place/TPS+Keputih/@-7.2947074,112.8071005,17z"
+    ],
+    "terverifikasi": true
+  },
+  {
+    "id": "tps-mojoarum",
+    "nama": "TPS Mojoarum",
+    "lat": -7.2640005,
+    "lng": 112.7747206,
+    "alamat": "Jalan Mulyorejo, Mojo, Surabaya",
+    "jenis": "TPS",
+    "plastik_diterima": [
+      "PET",
+      "HDPE",
+      "PP",
+      "kresek",
+      "sachet",
+      "styrofoam"
+    ],
+    "jam_buka": "Belum ada info",
+    "sumber": [
+      "Pemetaan tim Unplastic the Plastic (Desember 2026)",
+      "https://www.google.com/maps/place/TPS+Mojoarum/@-7.2640005,112.7747206,17z"
+    ],
+    "terverifikasi": true
+  },
+  {
+    "id": "tps-kaliwaron",
+    "nama": "TPS Kaliwaron",
+    "lat": -7.2634569,
+    "lng": 112.7693527,
+    "alamat": "Jalan Kaliwaron, Mojo, Surabaya",
+    "jenis": "TPS",
+    "plastik_diterima": [
+      "PET",
+      "HDPE",
+      "PP",
+      "kresek",
+      "sachet",
+      "styrofoam"
+    ],
+    "jam_buka": "Belum ada info",
+    "sumber": [
+      "Pemetaan tim Unplastic the Plastic (Desember 2026)",
+      "https://www.google.com/maps/place/TPS+KALIWARON/@-7.2634569,112.7693527,17z"
+    ],
+    "terverifikasi": true
+  },
+  {
+    "id": "tps-bogen-tambaksari",
+    "nama": "TPS Bogen Tambaksari",
+    "lat": -7.2513782,
+    "lng": 112.757479,
+    "alamat": "Jalan Bogen, Tambaksari, Surabaya",
+    "jenis": "TPS",
+    "plastik_diterima": [
+      "PET",
+      "HDPE",
+      "PP",
+      "kresek",
+      "sachet",
+      "styrofoam"
+    ],
+    "jam_buka": "Belum ada info",
+    "sumber": [
+      "Pemetaan tim Unplastic the Plastic (Desember 2026)",
+      "https://www.google.com/maps/place/TPS+Bogen+Tambaksari/@-7.2513782,112.757479,17z"
+    ],
+    "terverifikasi": true
+  },
+  {
+    "id": "tps-tambak-deres",
+    "nama": "TPS Tambak Deres",
+    "lat": -7.230849,
+    "lng": 112.7855012,
+    "alamat": "Jalan Kyai Tambak Deres, Bulak, Surabaya",
+    "jenis": "TPS",
+    "plastik_diterima": [
+      "PET",
+      "HDPE",
+      "PP",
+      "kresek",
+      "sachet",
+      "styrofoam"
+    ],
+    "jam_buka": "Belum ada info",
+    "sumber": [
+      "Pemetaan tim Unplastic the Plastic (Desember 2026)",
+      "https://www.google.com/maps/place/TPS+Tambak+Deres/@-7.230849,112.7855012,17z"
+    ],
+    "terverifikasi": true
+  },
+  {
+    "id": "tps-wonokusumo-kidul",
+    "nama": "TPS Wonokusumo Kidul",
+    "lat": -7.2256312,
+    "lng": 112.7523042,
+    "alamat": "Jalan Wonokusumo Kidul, Pegirian, Surabaya",
+    "jenis": "TPS",
+    "plastik_diterima": [
+      "PET",
+      "HDPE",
+      "PP",
+      "kresek",
+      "sachet",
+      "styrofoam"
+    ],
+    "jam_buka": "Belum ada info",
+    "sumber": [
+      "Pemetaan tim Unplastic the Plastic (Desember 2026)",
+      "https://www.google.com/maps/place/TPS+Wonokusumo+Kidul/@-7.2256312,112.7523042,17z"
+    ],
+    "terverifikasi": true
+  },
+  {
+    "id": "tps-tenggilis-utara",
+    "nama": "TPS Tenggilis Utara",
+    "lat": -7.3181521,
+    "lng": 112.7541551,
+    "alamat": "Jalan Tenggilis Utara, Tenggilis Mejoyo, Surabaya",
+    "jenis": "TPS",
+    "plastik_diterima": [
+      "PET",
+      "HDPE",
+      "PP",
+      "kresek",
+      "sachet",
+      "styrofoam"
+    ],
+    "jam_buka": "Belum ada info",
+    "sumber": [
+      "Pemetaan tim Unplastic the Plastic (Desember 2026)",
+      "https://www.google.com/maps/place/TPS+TENGGILIS+UTARA/@-7.3181521,112.7541551,17z"
+    ],
+    "terverifikasi": true
+  },
+  {
+    "id": "depo-manukan",
+    "nama": "Depo Sampah Manukan",
+    "lat": -7.2602303,
+    "lng": 112.6620742,
+    "alamat": "Jalan Manukan Lor, Manukan Kulon, Surabaya",
+    "jenis": "depo sampah",
+    "plastik_diterima": [
+      "PET",
+      "HDPE",
+      "PP",
+      "kresek",
+      "sachet",
+      "styrofoam"
+    ],
+    "jam_buka": "Belum ada info",
+    "sumber": [
+      "Pemetaan tim Unplastic the Plastic (Desember 2026)",
+      "https://www.google.com/maps/place/Depo+Sampah+Manukan/@-7.2602303,112.6620742,17z"
+    ],
+    "terverifikasi": true
+  },
+  {
+    "id": "tps-tengen",
+    "nama": "TPS Tengen",
+    "lat": -7.2632013,
+    "lng": 112.6799269,
+    "alamat": "Jalan Darmo Indah Barat II, Karangpoh, Surabaya",
+    "jenis": "TPS",
+    "plastik_diterima": [
+      "PET",
+      "HDPE",
+      "PP",
+      "kresek",
+      "sachet",
+      "styrofoam"
+    ],
+    "jam_buka": "Belum ada info",
+    "sumber": [
+      "Pemetaan tim Unplastic the Plastic (Desember 2026)",
+      "https://www.google.com/maps/place/TPS+Tengen/@-7.2632013,112.6799269,17z"
+    ],
+    "terverifikasi": true
+  },
+  {
+    "id": "tps-simomulyo",
+    "nama": "TPS Simomulyo",
+    "lat": -7.2603278,
+    "lng": 112.7128826,
+    "alamat": "Jalan Simomulyo I, Simomulyo, Surabaya",
+    "jenis": "TPS",
+    "plastik_diterima": [
+      "PET",
+      "HDPE",
+      "PP",
+      "kresek",
+      "sachet",
+      "styrofoam"
+    ],
+    "jam_buka": "Belum ada info",
+    "sumber": [
+      "Pemetaan tim Unplastic the Plastic (Desember 2026)",
+      "https://www.google.com/maps/place/TPS+Simomulyo/@-7.2603278,112.7128826,17z"
+    ],
+    "terverifikasi": true
+  },
+  {
+    "id": "tps-sonokwijenan",
+    "nama": "TPS Sonokwijenan",
+    "lat": -7.2763835,
+    "lng": 112.697768,
+    "alamat": "Jalan Pattimura, Sono Kwijenan, Surabaya",
+    "jenis": "TPS",
+    "plastik_diterima": [
+      "PET",
+      "HDPE",
+      "PP",
+      "kresek",
+      "sachet",
+      "styrofoam"
+    ],
+    "jam_buka": "Belum ada info",
+    "sumber": [
+      "Pemetaan tim Unplastic the Plastic (Desember 2026)",
+      "https://www.google.com/maps/place/Tps+sampah+sementara+sonokwijenan/@-7.2763835,112.697768,17z"
+    ],
+    "terverifikasi": true
+  },
+  {
+    "id": "tps-bukit-mas",
+    "nama": "TPS Bukit Mas",
+    "lat": -7.3010723,
+    "lng": 112.7073565,
+    "alamat": "Jalan KH Abdul Wahab Siamin, Dukuh Pakis, Surabaya",
+    "jenis": "TPS",
+    "plastik_diterima": [
+      "PET",
+      "HDPE",
+      "PP",
+      "kresek",
+      "sachet",
+      "styrofoam"
+    ],
+    "jam_buka": "Belum ada info",
+    "sumber": [
+      "Pemetaan tim Unplastic the Plastic (Desember 2026)",
+      "https://www.google.com/maps/place/TPS+Bukit+Mas/@-7.3010723,112.7073565,17z"
+    ],
+    "terverifikasi": true
+  },
+  {
+    "id": "tps-lakarsantri",
+    "nama": "TPS Lakarsantri",
+    "lat": -7.3059402,
+    "lng": 112.6337202,
+    "alamat": "Jalan Menuju Kantor Kecamatan Lakarsantri, Lakarsantri, Surabaya",
+    "jenis": "TPS",
+    "plastik_diterima": [
+      "PET",
+      "HDPE",
+      "PP",
+      "kresek",
+      "sachet",
+      "styrofoam"
+    ],
+    "jam_buka": "Belum ada info",
+    "sumber": [
+      "Pemetaan tim Unplastic the Plastic (Desember 2026)",
+      "https://www.google.com/maps/place/TPS+Lakarsantri/@-7.3059402,112.6337202,17z"
+    ],
+    "terverifikasi": true
+  },
+  {
+    "id": "tps-puri-lidah-kulon",
+    "nama": "TPS Puri Lidah Kulon",
+    "lat": -7.3045099,
+    "lng": 112.6524249,
+    "alamat": "Jalan Sepat Lidah Kulon VIIA, Lidah Kulon, Surabaya",
+    "jenis": "TPS",
+    "plastik_diterima": [
+      "PET",
+      "HDPE",
+      "PP",
+      "kresek",
+      "sachet",
+      "styrofoam"
+    ],
+    "jam_buka": "Belum ada info",
+    "sumber": [
+      "Pemetaan tim Unplastic the Plastic (Desember 2026)",
+      "https://www.google.com/maps/place/TPS+Puri+Lidah+Kulon/@-7.3045099,112.6524249,17z"
     ],
     "terverifikasi": true
   }
