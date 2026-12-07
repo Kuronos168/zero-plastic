@@ -7,7 +7,7 @@ sampah plastik terdekat **di Surabaya**. Pengunjung menekan tombol
 dengan jarak, jenis plastik yang diterima, jam buka, dan tombol
 **"Rute di Google Maps"**.
 
-> ℹ️ **Sumber data.** 40 lokasi di `data/lokasi.json` dikumpulkan dari situs resmi
+> ℹ️ **Sumber data.** 65 lokasi di `data/lokasi.json` dikumpulkan dari pemetaan tim, situs resmi
 > Pemkot/DLH, berita, direktori bank sampah, dan OpenStreetMap (link sumbernya ada di
 > kolom `sumber`). Tim memutuskan menandai semuanya `"terverifikasi": true` karena
 > tidak bisa mengecek satu per satu ke lapangan. Situs tetap mengingatkan pengunjung
@@ -103,8 +103,8 @@ Semua lokasi ada di **`data/lokasi.json`**. File ini berisi daftar yang diapit
 
 ### Catatan data
 
-Semua lokasi diambil dari sumber publik (November 2026) dan **tidak dicek ke
-lapangan**. Hal yang perlu diketahui kalau ada laporan dari pengunjung:
+Lokasi diambil dari sumber publik (November 2026) dan pemetaan tim lewat Google
+Maps (Desember 2026), dan **tidak dicek ke lapangan**. Hal yang perlu diketahui kalau ada laporan dari pengunjung:
 
 | Kelompok | Jumlah | Catatan |
 |---|---|---|
@@ -114,6 +114,7 @@ lapangan**. Hal yang perlu diketahui kalau ada laporan dari pengunjung:
 | Drop box plastik PLN di taman | 4 | Bungkul, Apsari, Harmoni, Sejarah (Juli–Oktober 2025). |
 | Waste station Rekosistem | 3 | Info 2021, bisa saja sudah tutup. |
 | Pos tukar botol Suroboyo Bus | 5 | Botol ditukar tiket bus; aturan dan lokasinya pernah berubah (2022–2023). |
+| Pemetaan tim (TPS, depo, tempat sampah, Bank Sampah Masidosi) | 25 | Dari spreadsheet tim (Desember 2026). TPS dan tempat sampah menampung sampah umum, jadi ditandai menerima semua jenis plastik. Jam buka belum ada info. TPS Klampis Ngasem dan Medokan Ayu titiknya di tengah kelurahan. |
 
 Lokasi yang titiknya perkiraan punya kolom `tujuan_gmaps`, jadi tombol "Rute"
 tetap mencari nama tempatnya di Google Maps. Kalau ada laporan tempat tutup atau

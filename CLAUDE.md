@@ -52,7 +52,7 @@ Array of objects:
 | `jam_buka` | string | yes | free text |
 | `kontak` | string | no | only with the owner's consent |
 | `tujuan_gmaps` | string | no | text Google Maps searches for directions (use when lat/lng is approximate) |
-| `sumber` | string[] | yes | source URLs for the info |
+| `sumber` | string[] | yes | source URLs for the info, or "Pemetaan tim Unplastic the Plastic (<month year>)" for places from the team's own mapping |
 | `terverifikasi` | boolean | yes | |
 
 Entries with invalid `nama`/`lat`/`lng` are skipped by app.js (console warning).
